@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<img title=”my picture hint” src="2004.webp" width=”40”  height=”40” alt=”if the picture not found”>     
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>برنامج غذائي</title>
+    <style>
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>برنامج غذائي صحي</h1>
+        <button onclick="showDiet('muscle')">نظام زيادة العضلات</button>
+        <button onclick="showDiet('weightLoss')">نظام خسارة الوزن</button>
+        <button onclick="showDiet('recipes')">وصفات صحية</button>
+        <div id="dietPlan"></div>
+    </div>
+
+    <script>
+        function showDiet(type) {
+            let plan = document.getElementById('dietPlan');
+            if (type === 'muscle') {
+                plan.innerHTML = "<h2>نظام زيادة العضلات</h2><p>وجبات غنية بالبروتين مثل الدجاج المشوي، البيض، المكسرات، والبقوليات.</p>";
+            } else if (type === 'weightLoss') {
+                plan.innerHTML = "<h2>نظام خسارة الوزن</h2><p>وجبات قليلة السعرات مثل السلطات، الفواكه، المشويات، والخضروات المطهية بالبخار.</p>";
+            } else if (type === 'recipes') {
+                plan.innerHTML = "<h2>وصفات صحية</h2><p>أمثلة: سلطة الكينوا، شوربة العدس، سموثي الفواكه الطازجة.</p>";
+            }
+        }
+        
+    </script>
+
+</body>
+</html>
+<a href="موقع_ويب.html">back</a>

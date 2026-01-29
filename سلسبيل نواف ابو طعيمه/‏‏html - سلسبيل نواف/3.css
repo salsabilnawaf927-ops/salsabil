@@ -1,0 +1,39 @@
+
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        button {
+            padding: 10px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+body {
+            font-family: Arial, sans-serif;
+            direction: rtl;
+            text-align: right;
+            margin: 20px;
+            background-color: #857171;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: rgb(161, 129, 129);
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .post {
+            border-bottom: 1px solid #a78b8b;
+            padding-bottom: 15px;
+            margin-bottom: 15px;
+        }
+        .post h2 {
+            color: #333;
+        }
+        .post p {
+            color: #666;
+        }
+        .date {
+            font-size: 12px;
+            color: #888;
+        }
